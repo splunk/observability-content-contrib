@@ -38,7 +38,7 @@ To begin modify the OpenTelemetry agent yaml file, sections for:
 * receivers
 * exporters
 
-The extensions, receievers, and exporter sections need to have a semi-colon and a non-conflicting port such as 7070 appended to the endpoint value.
+The extensions, receivers, and exporter sections need to have a colon and a non-conflicting port such as 7070 appended to the endpoint value.
 
 ### Modify the `httpforwarder` Receiver configuration section
 

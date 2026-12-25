@@ -80,9 +80,9 @@ func parseArgs() Args {
 	flag.StringVar(&args.APIToken, "api-token", "", "API token for authentication")
 	flag.StringVar(&args.APIURL, "api-url", "https://app.us0.signalfx.com", "The API URL for Splunk Observability")
 	flag.StringVar(&args.Directory, "dir", "", "Working directory where TF files will be written.")
-	flag.StringVar(&groups, "groups", "", "Comma-separated list  dashboard group IDs in Splunk Observability to import. Required.")
+	flag.StringVar(&groups, "groups", "", "Comma-separated list of dashboard group IDs in Splunk Observability to import. Required.")
 	flag.StringVar(&args.TFPath, "tf-path", "terraform", "The path to the Terraform binary")
-	flag.BoolVar(&args.AddVarFile, "add-var-file", false, "Add variables.tf file to the directory. This file only defines variabled the generated terraform code uses.")
+	flag.BoolVar(&args.AddVarFile, "add-var-file", false, "Add variables.tf file to the directory. This file only defines variables the generated terraform code uses.")
 	flag.BoolVar(&args.AddVersionsFile, "add-versions-file", false, "Add versions.tf file to the directory. This file will have terraform block with version requirements.")
 	flag.BoolVar(&args.AllowChartNameConflict, "allow-chart-name-conflict", false, "Allow charts with the same name in a dashboard. This will add an index at the end of the chart's name attribute and resource name to resolve conflict in naming. It is recommended to rename charts when you export the dashboards to TF for the first time.")
 	flag.Usage = func() {
