@@ -43,10 +43,10 @@ Setup according to [receiver documentation](https://github.com/open-telemetry/op
 
 ### Snowflake Queries (overview):
   - More detailed breakdown of queries, errors, queuing , query status, etc
-  - Table for detailed investigtion of errors including error messages, usernames, etc
+  - Table for detailed investigation of errors including error messages, usernames, etc
 
 ### Snowflake Cost:
-  - Cyclical daily counts of credit usage broken down by tipe
+  - Cyclical daily counts of credit usage broken down by type
   - Charts for credit usage over time broken down by type
   - Charts detailing storage usage over time broken down by type
 

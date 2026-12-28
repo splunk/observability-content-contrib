@@ -1,14 +1,14 @@
-# AWS Lambda Instrumetation Example with VPC-Connected OpenTelemetry Collector Gateway
+# AWS Lambda Instrumentation Example with VPC-Connected OpenTelemetry Collector Gateway
 This project is intended as an example implementation of an Otel-instrumented Python Lambda using the [AWS Serverless Application Model (SAM)](https://aws.amazon.com/serverless/sam/).
 The additional AWS Resources included in this template support the Splunk-recommended best practice of sending Lambda telemetry to an OpenTelemetry Collector Gateway.
 
-For additional information about the AWS SAM framework please refer to the [original README file](./ORIGINAL_README.md) generated with this sample's inital call to `sam init`. This is provided for historical purposes and contains some helpful information about AWS SAM.
+For additional information about the AWS SAM framework please refer to the [original README file](./ORIGINAL_README.md) generated with this sample's initial call to `sam init`. This is provided for historical purposes and contains some helpful information about AWS SAM.
 
 # Pre-Requisites
 1. Python 3.9 set as the active Python interpreter on your local machine. [Pyenv](https://github.com/pyenv/pyenv) is a great tool for managing different Python versions globally, locally for a given directory or a virtual environment.  Installation can be done with [Homebrew](https://github.com/pyenv/pyenv#homebrew-in-macos) on a Mac or with the [installer tool](https://github.com/pyenv/pyenv-installer).  Using whatever Python version management tool you like, ensure that Python 3.9.x is installed.  For example, to use Python 3.9.13 globally on your local machine, execute the following:
  ```bash
 pyenv install 3.9.13
-pyev global 3.9.13
+pyenv global 3.9.13
 ```
 Verify the version of your Python interpreter by executing
 ```bash
@@ -19,7 +19,7 @@ If you prefer some other means to manage the active Python interpreter for your 
 2. Installation and configuration of the [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-install.html)
 3. IAM Permissions to deploy Cloudformation templates into an AWS Account. This is accomplished most easily by associating the `AdministratorAccess` AWS managed policy to a role associated to the User account under which Cloudformation will run.
 4. An EC2 Access Key Pair available in `us-east-1`.  This will be needed during the initial guided deploy wizard. You will need only the "Name" of the Key Pair.
-5. A valid ingest Access Token from Splunk Observability Cloud org.  The realm (`us0`|`eu0`, etc...) are required to execute this build. 
+5. A valid ingest Access Token from Splunk Observability Cloud org.  The realm (`us0`|`eu0`, etc...) is required to execute this build. 
 
 # Build and Deploy:
 1. Install [AWS SAM CLI](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-install.html)

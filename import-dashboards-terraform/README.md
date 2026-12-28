@@ -1,6 +1,6 @@
 # Terraform Import SignalFx Dashboards
 
-This folder contains helper scripts for importing SignalFx dashboard groups. along with their linked dashboards and charts, into Terraform code. This tool enables users to create dashboards in the SignalFx UI and then convert them into infrastructure-as-code for better version control and automation.
+This folder contains helper scripts for importing SignalFx dashboard groups, along with their linked dashboards and charts, into Terraform code. This tool enables users to create dashboards in the SignalFx UI and then convert them into infrastructure-as-code for better version control and automation.
 
 ## Usage
 
@@ -38,7 +38,7 @@ To build docker image with the script binary and terraform installed, run the fo
 make build
 ```
 
-It is recommeded to pull the latest version of the repo and run build cmd before running the script.
+It is recommended to pull the latest version of the repo and run build cmd before running the script.
 
 ### Cleaning up the Docker Image
 
@@ -62,7 +62,7 @@ Currently supported options -
 ❯ docker run import-tf-script --help
 Usage: /app/main [options]
   -add-var-file
-        Add variables.tf file to the directory. This file only defines variabled the generated terraform code uses.
+        Add variables.tf file to the directory. This file only defines variables the generated terraform code uses.
   -add-versions-file
         Add versions.tf file to the directory. This file will have terraform block with version requirements.
   -allow-chart-name-conflict
@@ -74,7 +74,7 @@ Usage: /app/main [options]
   -dir string
         Working directory where TF files will be written.
   -groups string
-        Comma-separated list  dashboard group IDs in Splunk Observability to import. Required.
+        Comma-separated list of dashboard group IDs in Splunk Observability to import. Required.
   -tf-path string
         The path to the Terraform binary (default "terraform")
 ```
